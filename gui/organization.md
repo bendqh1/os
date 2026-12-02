@@ -1,6 +1,7 @@
-Four first columns | Top to Bottom, Left to Right:
+First columns | Top to Bottom, Left to Right:
 
 * Shortcuts
+* Scripts
 * Directories
 * General files
 * Downloaded files
