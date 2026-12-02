@@ -6,3 +6,4 @@ First columns | Top to Bottom, Left to Right:
 * General files
 * Downloaded files
 * Recycle bin
+* All other files
