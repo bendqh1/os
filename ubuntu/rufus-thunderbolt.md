@@ -1,5 +1,3 @@
-# Ubuntu Live USB — eGPU Detection Test
-
 ## 1. Create a bootable USB
 
 1. Download [Ubuntu Desktop](<https://ubuntu.com/download/desktop>).
