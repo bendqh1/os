@@ -4,9 +4,11 @@ Middle-click autoscrolling - clicking the mouse scrolling wheel and moving the m
 
 ## Keyboard shortcuts
 
+```
 CTRL + Shift + C == Copy
 CTRL + Shift + V == Paste
 Alt + CTRL + T == Terminal
+```
 
 ## Get current Ubuntu version
 
