@@ -1,6 +1,6 @@
-Scrollbar scrolling - vertical/horizontal scrolling by dragging scrollbars (should be available system-wide).
-Mousewheel scrolling - vertical scrolling by rotating the mouse scrolling wheel (should be available system-wide).
-Middle-click autoscrolling - clicking the mouse scrolling wheel and moving the mouse down and up to scroll vertically (should be available system-wide).
+* Scrollbar scrolling - vertical/horizontal scrolling by dragging scrollbars (should be available system-wide).
+* Mousewheel scrolling - vertical scrolling by rotating the mouse scrolling wheel (should be available system-wide).
+* Middle-click autoscrolling - clicking the mouse scrolling wheel and moving the mouse down and up to scroll vertically (should be available system-wide).
 
 ## Keyboard shortcuts
 
